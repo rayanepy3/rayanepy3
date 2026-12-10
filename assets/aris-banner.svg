@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" role="img" aria-label="ARIS Informatique — prestataire informatique pour TPE et PME à Strasbourg et en Alsace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1F3A"/>
+      <stop offset="1" stop-color="#123A6B"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B1F3A" stop-opacity="1"/>
+      <stop offset="0.07" stop-color="#0B1F3A" stop-opacity="0"/>
+      <stop offset="0.93" stop-color="#123A6B" stop-opacity="0"/>
+      <stop offset="1" stop-color="#123A6B" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="0" y="0" width="1000" height="110" rx="14"/></clipPath>
+    <style>
+      .track { animation: scroll 36s linear infinite; }
+      @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-2072px); } }
+      .brand { font: 800 34px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #FFFFFF; letter-spacing: 3px; }
+      .item  { font: 500 20px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #A9C7F0; letter-spacing: 1px; }
+      .dot   { fill: #2F81F7; }
+      .line  { animation: glow 3s ease-in-out infinite; }
+      @keyframes glow { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="110" fill="url(#bg)"/>
+    <g class="track">
+      <g id="seq">
+        <text x="40" y="66" class="brand">ARIS INFORMATIQUE</text>
+        <circle cx="522" cy="55" r="5" class="dot"/>
+        <text x="552" y="63" class="item">Réseaux &amp; Wi-Fi</text>
+        <circle cx="774" cy="55" r="5" class="dot"/>
+        <text x="804" y="63" class="item">Infogérance &amp; support</text>
+        <circle cx="1097" cy="55" r="5" class="dot"/>
+        <text x="1127" y="63" class="item">Cybersécurité</text>
+        <circle cx="1323" cy="55" r="5" class="dot"/>
+        <text x="1353" y="63" class="item">Téléphonie</text>
+        <circle cx="1512" cy="55" r="5" class="dot"/>
+        <text x="1542" y="63" class="item">Logiciels &amp; ERP</text>
+        <circle cx="1753" cy="55" r="5" class="dot"/>
+        <text x="1783" y="63" class="item">Strasbourg &amp; Alsace</text>
+      </g>
+      <use href="#seq" x="2072"/>
+    </g>
+    <rect width="1000" height="110" fill="url(#fade)"/>
+    <rect x="0" y="104" width="1000" height="6" fill="#2F81F7" class="line"/>
+  </g>
+</svg>
