@@ -15,7 +15,8 @@
 - 💼 Alternant chez **[ARIS Informatique](https://www.aris-informatique.fr)**, prestataire informatique pour les TPE et PME à Strasbourg et en Alsace
 - 🌐 Au quotidien : réseaux, Wi-Fi, support et infogérance
 - 🤖 J'aime automatiser : connecteurs IA, scripts Python, outils internes
-- 📚 Toujours en train d'apprendre quelque chose de nouveau
+- 📖 Sur mon temps libre : amateur d'échecs, apprenti pianiste et passionné de Formule 1
+- 🌏 Toujours prêt à explorer et comprendre le monde qui nous entoure
 
 ### 🛠️ Stack
 
