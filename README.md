@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://www.aris-informatique.fr">
-    <img src="assets/aris-banner.svg" alt="ARIS Informatique" width="100%" />
-  </a>
+  <img src="assets/frise.svg" alt="Draven player, Project Zomboid, échecs, Dune, Warhammer, Formule 1, piano" width="100%" />
 </p>
 
 <p align="center">
